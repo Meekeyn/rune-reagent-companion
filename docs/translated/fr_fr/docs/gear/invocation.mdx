@@ -1,0 +1,28 @@
+---
+title: Pierres d'invocation
+---
+
+Un [Pierre d'invocation](@runeandreagent:invocation_stone) lance un sort de sceau sur un signal de pierre rouge et paie depuis sa propre pochette.
+
+## Configuration
+
+1. Placez-le sur un sol, un mur ou un plafond. Les sorts sortent par le visage gravé.
+2. Insérez un sceau et choisissez un sort.
+3. Insérez une pochette avec des poudres.
+4. Donnez-lui de la pierre rouge.
+
+## Modes
+
+| Mode | Comportement |
+|---|---|
+| Répétitions | Lance encore et encore lorsqu'il est alimenté |
+| Pouls | Lance une fois par impulsion |
+
+## Automatisation
+
+- Les trémies peuvent remplir la pochette.
+- Les parchemins de sorts peuvent remplacer le signe ; alors aucune poudre n'est nécessaire, un parchemin par coulée.
+- Comparateur, **Approvisionnement** : quelle quantité reste-t-il de la poudre la plus rare ; 0 signifie qu'il ne peut pas lancer de sort.
+- Comparateur, **Succès** : un court signal complet après chaque lancer.
+
+Seuls le propriétaire, son équipe et les opérateurs peuvent l'ouvrir. Passez la souris sur la ligne d'état pour voir pourquoi il attend.

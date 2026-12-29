@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Пресс для свитков",
+ "rrjeiscrolls.tier": "Ранг %s · %s",
+ "rrjeiscrolls.circle.hand": "только свободный круг",
+ "rrjeiscrolls.circle.anchored": "только закреплённый круг",
+ "rrjeiscrolls.circle.any": "свободный или закреплённый круг",
+ "rrjeiscrolls.what": "Что делает",
+ "rrjeiscrolls.stats": "Характеристики",
+ "rrjeiscrolls.cooldown": "Перезарядка на камне призыва: %s с",
+ "rrjeiscrolls.use": "Как применить свиток",
+ "rrjeiscrolls.print": "Как напечатать на прессе",
+ "rrjeiscrolls.cancel": "Как отменить",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Scroll Press",
+ "rrjeiscrolls.tier": "Tier %s · %s",
+ "rrjeiscrolls.circle.hand": "free-floating circle only",
+ "rrjeiscrolls.circle.anchored": "anchored circle only",
+ "rrjeiscrolls.circle.any": "free-floating or anchored circle",
+ "rrjeiscrolls.what": "What it does",
+ "rrjeiscrolls.stats": "Numbers",
+ "rrjeiscrolls.cooldown": "Invocation Stone cooldown: %s s",
+ "rrjeiscrolls.use": "Using the scroll",
+ "rrjeiscrolls.print": "Printing at the Scroll Press",
+ "rrjeiscrolls.cancel": "How to cancel",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

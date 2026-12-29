@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Прес для сувоїв",
+ "rrjeiscrolls.tier": "Ранг %s · %s",
+ "rrjeiscrolls.circle.hand": "лише вільне коло",
+ "rrjeiscrolls.circle.anchored": "лише закріплене коло",
+ "rrjeiscrolls.circle.any": "вільне або закріплене коло",
+ "rrjeiscrolls.what": "Що робить",
+ "rrjeiscrolls.stats": "Характеристики",
+ "rrjeiscrolls.cooldown": "Перезаряджання на камені прикликання: %s с",
+ "rrjeiscrolls.use": "Як застосувати сувій",
+ "rrjeiscrolls.print": "Як надрукувати на пресі",
+ "rrjeiscrolls.cancel": "Як скасувати",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

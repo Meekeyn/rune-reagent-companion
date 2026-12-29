@@ -1,0 +1,2 @@
+{"required": true, "minVersion": "0.8", "package": "com.rrwheel.mixin", "compatibilityLevel": "JAVA_21",
+ "client": ["RadialOverlayMixin", "RadialOverlayInvoker"], "injectors": {"defaultRequire": 1}}

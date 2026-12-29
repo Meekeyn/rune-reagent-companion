@@ -1,0 +1,16 @@
+{
+  "overview.mdx": "Cómo leer las listas de hechizos",
+  "categories.mdx": "Categorías de hechizos",
+  "coal.mdx": "Hechizos - Fuego (Carbón)",
+  "redstone.mdx": "Hechizos - Energía (Redstone)",
+  "copper.mdx": "Hechizos - Rayo (Cobre)",
+  "lapis.mdx": "Hechizos - Vista (Lapislázuli)",
+  "iron.mdx": "Hechizos - Barreras (Hierro)",
+  "diamond.mdx": "Hechizos - Construcciones (Diamante)",
+  "emerald.mdx": "Hechizos - Vida (Esmeralda)",
+  "gold.mdx": "Hechizos - Empoderamiento (Oro)",
+  "amethyst.mdx": "Hechizos - Espacio (Amatista)",
+  "crying_obsidian.mdx": "Hechizos - Abismo (Obsidiana Llorando)",
+  "soul.mdx": "Hechizos - Espíritus (Alma)",
+  "star.mdx": "Hechizos - Estrellas (Estrella)"
+}

@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Défilement Appuyez sur",
+ "rrjeiscrolls.tier": "Niveau %1$s · %2$s",
+ "rrjeiscrolls.circle.hand": "cercle flottant uniquement",
+ "rrjeiscrolls.circle.anchored": "cercle ancré uniquement",
+ "rrjeiscrolls.circle.any": "cercle flottant ou ancré",
+ "rrjeiscrolls.what": "Ce que ça fait",
+ "rrjeiscrolls.stats": "Numéros",
+ "rrjeiscrolls.cooldown": "Temps de recharge de la pierre d'invocation : %1$s s",
+ "rrjeiscrolls.use": "Utiliser le parchemin",
+ "rrjeiscrolls.print": "Impression sur la presse à défilement",
+ "rrjeiscrolls.cancel": "Comment annuler",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "스크롤 프레스",
+ "rrjeiscrolls.tier": "등급 %1$s · %2$s",
+ "rrjeiscrolls.circle.hand": "자유롭게 떠다니는 원만",
+ "rrjeiscrolls.circle.anchored": "고정된 원만",
+ "rrjeiscrolls.circle.any": "자유롭게 떠다니거나 고정된 원",
+ "rrjeiscrolls.what": "기능",
+ "rrjeiscrolls.stats": "숫자",
+ "rrjeiscrolls.cooldown": "호출석 쿨다운: %1$s초",
+ "rrjeiscrolls.use": "스크롤 사용하기",
+ "rrjeiscrolls.print": "스크롤 프레스에서 인쇄하기",
+ "rrjeiscrolls.cancel": "취소 방법",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

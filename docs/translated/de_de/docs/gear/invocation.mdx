@@ -1,0 +1,28 @@
+---
+title: Anrufungssteine
+---
+
+Ein [Anrufungsstein](@runeandreagent:invocation_stone) wirkt den Zauber eines Siegels auf ein Redstone-Signal und zahlt aus seinem eigenen Beutel.
+
+## Einrichtung
+
+1. Platzieren Sie es auf dem Boden, an der Wand oder an der Decke. Zauber wirken durch das gravierte Gesicht.
+2. Füge ein Siegel ein und wähle einen Zauberspruch.
+3. Legen Sie einen Beutel mit Pulver ein.
+4. Geben Sie ihm Redstone.
+
+## Modi
+
+| Modus | Verhalten |
+|---|---|
+| Wiederholt | Wirkt immer wieder, während er mit Strom versorgt wird |
+| Puls | Wirkt einmal pro Impuls |
+
+## Automatisierung
+
+- Hopper können den Beutel füllen.
+- Zauberrollen können das Siegel ersetzen; dann wird kein Pulver benötigt, eine Schriftrolle pro Guss.
+- Komparator, **Vorrat**: wie viel vom knappsten Pulver übrig bleibt; 0 bedeutet, dass es nicht gewirkt werden kann.
+- Komparator, **Erfolg**: ein kurzes Vollsignal nach jedem Wurf.
+
+Nur der Eigentümer, sein Team und die Bediener können es öffnen. Bewegen Sie den Mauszeiger über die Statuszeile, um zu sehen, warum sie wartet.

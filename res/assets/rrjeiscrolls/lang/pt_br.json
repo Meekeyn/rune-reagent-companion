@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Rolar Pressione",
+ "rrjeiscrolls.tier": "Nível %1$s · %2$s",
+ "rrjeiscrolls.circle.hand": "apenas círculo flutuante",
+ "rrjeiscrolls.circle.anchored": "apenas círculo ancorado",
+ "rrjeiscrolls.circle.any": "círculo flutuante ou ancorado",
+ "rrjeiscrolls.what": "O que isso faz",
+ "rrjeiscrolls.stats": "Números",
+ "rrjeiscrolls.cooldown": "Tempo de recarga da Pedra de Invocação: %1$s s",
+ "rrjeiscrolls.use": "Usando o pergaminho",
+ "rrjeiscrolls.print": "Imprimindo na Scroll Press",
+ "rrjeiscrolls.cancel": "Como cancelar",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

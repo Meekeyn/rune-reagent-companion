@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "滚动压力机",
+ "rrjeiscrolls.tier": "第 %1$s 级 · %2$s",
+ "rrjeiscrolls.circle.hand": "仅自由浮动圆",
+ "rrjeiscrolls.circle.anchored": "仅锚定圆",
+ "rrjeiscrolls.circle.any": "自由浮动或固定的圆圈",
+ "rrjeiscrolls.what": "它的作用",
+ "rrjeiscrolls.stats": "数字",
+ "rrjeiscrolls.cooldown": "召唤石冷却时间：%1$s 秒",
+ "rrjeiscrolls.use": "使用卷轴",
+ "rrjeiscrolls.print": "在滚动印刷机上印刷",
+ "rrjeiscrolls.cancel": "如何取消",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

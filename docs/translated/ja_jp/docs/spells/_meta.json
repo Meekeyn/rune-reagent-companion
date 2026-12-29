@@ -1,0 +1,16 @@
+{
+  "overview.mdx": "呪文リストの見方",
+  "categories.mdx": "呪文のカテゴリ",
+  "coal.mdx": "呪文 - 火（石炭）",
+  "redstone.mdx": "呪文 - エネルギー (レッドストーン)",
+  "copper.mdx": "呪文 - ライトニング (銅)",
+  "lapis.mdx": "呪文 - 視覚 (ラピス)",
+  "iron.mdx": "呪文 - バリア（鉄）",
+  "diamond.mdx": "呪文 - 構築物 (ダイヤモンド)",
+  "emerald.mdx": "呪文 - ライフ (エメラルド)",
+  "gold.mdx": "呪文 - エンパワーメント (ゴールド)",
+  "amethyst.mdx": "呪文 - スペース (アメジスト)",
+  "crying_obsidian.mdx": "呪文 - アビス (クライングオブシディアン)",
+  "soul.mdx": "呪文 - スピリット (ソウル)",
+  "star.mdx": "呪文 - スター (スター)"
+}

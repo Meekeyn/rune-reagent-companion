@@ -1,0 +1,15 @@
+{
+  "grimoire.mdx": "Zauberbuch",
+  "reagent_pouch.mdx": "Reagenzbeutel",
+  "reinforced_reagent_pouch.mdx": "Verstärkter Reagenzbeutel",
+  "runic_reagent_pouch.mdx": "Runen-Reagenzbeutel",
+  "spatial_reagent_pouch.mdx": "Räumlicher Reagenzbeutel",
+  "iron_signet.mdx": "Eisernes Siegel",
+  "obsidian_signet.mdx": "Obsidian-Siegel",
+  "soul_signet.mdx": "Seelensiegel",
+  "ender_signet.mdx": "Ender-Siegel",
+  "spell_scroll.mdx": "Zauberrolle",
+  "torn_page.mdx": "Zerrissene Grimoire-Seite",
+  "blank_blueprint.mdx": "Leeres Pergament",
+  "arcane_blueprint.mdx": "Pergament beschriftet"
+}

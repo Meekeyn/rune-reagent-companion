@@ -1,0 +1,28 @@
+---
+title: Invocation Stones
+---
+
+An [Invocation Stone](@runeandreagent:invocation_stone) casts a signet's spell on a redstone signal and pays from its own pouch.
+
+## Setup
+
+1. Place it on a floor, wall or ceiling. Spells leave through the engraved face.
+2. Insert a signet and pick a spell.
+3. Insert a pouch with powders.
+4. Give it redstone.
+
+## Modes
+
+| Mode | Behaviour |
+|---|---|
+| Repeats | Casts again and again while powered |
+| Pulse | Casts once per pulse |
+
+## Automation
+
+- Hoppers can fill the pouch.
+- Spell Scrolls can replace the signet; then no powder is needed, one scroll per cast.
+- Comparator, **Supply**: how much of the scarcest powder is left; 0 means it cannot cast.
+- Comparator, **Success**: a short full signal after each cast.
+
+Only the owner, their team and operators can open it. Hover over the status line to see why it is waiting.

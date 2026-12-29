@@ -1,0 +1,9 @@
+{
+  "schema": "1",
+  "id": "rune-reagent-companion",
+  "modid": "runeandreagent",
+  "platforms": {
+    "curseforge": "rune-reagent-companion"
+  },
+  "owners": ["meekeyn"]
+}

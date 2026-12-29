@@ -1,0 +1,10 @@
+{
+ "rrwheel.title": "Радіальне меню Rune & Reagent",
+ "rrwheel.scale": "Розмір: %s%%",
+ "rrwheel.ring": "Кільце: %s",
+ "rrwheel.reset": "Скинути",
+ "key.rrwheel.open": "Налаштування радіального меню",
+ "key.categories.rrwheel": "Rune & Reagent: радіальне меню",
+ "rrwheel.heading": "Радіальне меню",
+ "rrwheel.need_world": "Увійдіть у світ, щоб побачити меню"
+}

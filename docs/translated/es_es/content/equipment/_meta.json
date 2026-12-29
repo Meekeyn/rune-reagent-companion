@@ -1,0 +1,15 @@
+{
+  "grimoire.mdx": "Grimorio",
+  "reagent_pouch.mdx": "Bolsa de reactivo",
+  "reinforced_reagent_pouch.mdx": "Bolsa de reactivo reforzada",
+  "runic_reagent_pouch.mdx": "Bolsa de reactivos rúnicos",
+  "spatial_reagent_pouch.mdx": "Bolsa de reactivo espacial",
+  "iron_signet.mdx": "Sello de hierro",
+  "obsidian_signet.mdx": "Sello de obsidiana",
+  "soul_signet.mdx": "Sello del alma",
+  "ender_signet.mdx": "Sello de Ender",
+  "spell_scroll.mdx": "Pergamino de hechizo",
+  "torn_page.mdx": "Página de grimorio rota",
+  "blank_blueprint.mdx": "Pergamino en blanco",
+  "arcane_blueprint.mdx": "Vitela con inscripciones"
+}

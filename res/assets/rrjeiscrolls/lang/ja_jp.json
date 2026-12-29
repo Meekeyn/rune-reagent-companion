@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "スクロールプレス",
+ "rrjeiscrolls.tier": "ティア %1$s · %2$s",
+ "rrjeiscrolls.circle.hand": "フリーフローティングサークルのみ",
+ "rrjeiscrolls.circle.anchored": "アンカーされた円のみ",
+ "rrjeiscrolls.circle.any": "フリーフローティングまたはアンカーサークル",
+ "rrjeiscrolls.what": "何をするのか",
+ "rrjeiscrolls.stats": "数字",
+ "rrjeiscrolls.cooldown": "召喚石のクールダウン: %1$s 秒",
+ "rrjeiscrolls.use": "スクロールの使用",
+ "rrjeiscrolls.print": "スクロールプレスでの印刷",
+ "rrjeiscrolls.cancel": "キャンセル方法",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

@@ -1,0 +1,14 @@
+{
+ "rrjeiscrolls.scroll_press": "Scrollen Drücken",
+ "rrjeiscrolls.tier": "Stufe %1$s · %2$s",
+ "rrjeiscrolls.circle.hand": "Nur freischwebender Kreis",
+ "rrjeiscrolls.circle.anchored": "Nur verankerter Kreis",
+ "rrjeiscrolls.circle.any": "frei schwebender oder verankerter Kreis",
+ "rrjeiscrolls.what": "Was es bewirkt",
+ "rrjeiscrolls.stats": "Zahlen",
+ "rrjeiscrolls.cooldown": "Abklingzeit des Anrufungssteins: %1$s s",
+ "rrjeiscrolls.use": "Mit der Schriftrolle",
+ "rrjeiscrolls.print": "Drucken mit der Scrollpresse",
+ "rrjeiscrolls.cancel": "So kündigen Sie",
+ "oracle_index.title.runeandreagent": "Rune & Reagent"
+}

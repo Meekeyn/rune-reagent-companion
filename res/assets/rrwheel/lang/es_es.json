@@ -1,0 +1,10 @@
+{
+ "rrwheel.title": "Menú radial de runas y reactivos",
+ "rrwheel.scale": "Tamaño: %1$s%%",
+ "rrwheel.ring": "Anillo: %1$s",
+ "rrwheel.reset": "Reiniciar",
+ "key.rrwheel.open": "Configuración del menú radial",
+ "key.categories.rrwheel": "Runa y reactivo: menú radial",
+ "rrwheel.heading": "Menú radial",
+ "rrwheel.need_world": "Únete a un mundo para ver el menú."
+}

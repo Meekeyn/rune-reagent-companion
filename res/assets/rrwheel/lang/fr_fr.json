@@ -1,0 +1,10 @@
+{
+ "rrwheel.title": "Menu radial des runes et des réactifs",
+ "rrwheel.scale": "Taille : %1$s%%",
+ "rrwheel.ring": "Sonnerie : %1$s",
+ "rrwheel.reset": "Réinitialiser",
+ "key.rrwheel.open": "Paramètres du menu radial",
+ "key.categories.rrwheel": "Rune et réactif : menu radial",
+ "rrwheel.heading": "Menu radial",
+ "rrwheel.need_world": "Rejoignez un monde pour voir le menu"
+}
