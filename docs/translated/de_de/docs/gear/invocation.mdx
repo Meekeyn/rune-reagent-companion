@@ -22,9 +22,21 @@ Ein [Anrufungsstein](@runeandreagent:invocation_stone) wirkt den Zauber eines Si
 
 ## Automatisierung
 
-- Hopper können den Beutel füllen.
+- Trichter können den Beutel füllen.
 - Zauberrollen können das Siegel ersetzen; dann wird kein Pulver benötigt, eine Schriftrolle pro Guss.
 - Komparator, **Vorrat**: wie viel vom knappsten Pulver übrig bleibt; 0 bedeutet, dass es nicht gewirkt werden kann.
 - Komparator, **Erfolg**: ein kurzes Vollsignal nach jedem Wurf.
 
 Nur der Besitzer, sein Team und Operatoren im Kreativmodus können ihn öffnen. Bewegen Sie den Mauszeiger über die Statuszeile, um zu sehen, warum sie wartet.
+
+## Runenkreide
+
+**Runenkreide** ist ein stärkerer Redstone-Staub, gemacht für: **Anrufungsstein**.
+
+- Leitet ein Signal in voller Stärke über jede Entfernung und ist fast unsichtbar, solange kein Signal anliegt.
+- Lässt sich auch auf Wände und Decken zeichnen und läuft um Ecken.
+- Verbindet sich nicht mit Redstone-Staub. Verbinde beide mit einem Verstärker.
+- Solange du es in der Hand hältst, siehst du die Linien und die Kerbe jedes Steins in Blau.
+- Damit ein Stein den nächsten auslöst, stelle beim ersten die Ausgabe auf **Erfolg** und zeichne eine Linie von seiner Kerbe zum nächsten. Schleiche und benutze einen Stein mit leeren Händen, um ihn zu drehen.
+
+<CraftingRecipe slots={['minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'minecraft:redstone', 'runeandreagent:lapis_powder']} result="runeandreagent:runic_dust" count={8} />

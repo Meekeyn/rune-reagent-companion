@@ -8,8 +8,11 @@
   "obsidian_signet.mdx": "Печатка з обсидіану",
   "soul_signet.mdx": "Печатка душі",
   "ender_signet.mdx": "Ендер Печатка",
-  "spell_scroll.mdx": "Прокрутка заклинань",
+  "spell_scroll.mdx": "Сувій заклинання",
   "torn_page.mdx": "Вирвана сторінка гримуара",
   "blank_blueprint.mdx": "Пустий пергамент",
-  "arcane_blueprint.mdx": "Вписаний пергамент"
+  "arcane_blueprint.mdx": "Вписаний пергамент",
+  "runic_dust.mdx": "Рунічна крейда",
+  "kinleaf.mdx": "Кінліф",
+  "bottomless_reagent_pouch.mdx": "Мішечок реагентів без дна"
 }

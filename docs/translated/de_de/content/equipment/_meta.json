@@ -9,7 +9,10 @@
   "soul_signet.mdx": "Seelensiegel",
   "ender_signet.mdx": "Ender-Siegel",
   "spell_scroll.mdx": "Zauberrolle",
-  "torn_page.mdx": "Zerrissene Grimoire-Seite",
+  "torn_page.mdx": "Zerrissene Zauberbuch-Seite",
   "blank_blueprint.mdx": "Leeres Pergament",
-  "arcane_blueprint.mdx": "Pergament beschriftet"
+  "arcane_blueprint.mdx": "Pergament beschriftet",
+  "runic_dust.mdx": "Runenkreide",
+  "kinleaf.mdx": "Kinleaf",
+  "bottomless_reagent_pouch.mdx": "Bodenloser Reagenzbeutel"
 }

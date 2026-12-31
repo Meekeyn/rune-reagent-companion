@@ -1,10 +1,10 @@
 {
-  "alchemical_workbench.mdx": "Alchemical Workbench",
-  "drafting_table.mdx": "Drafting Table",
-  "research_table.mdx": "Scroll Press",
-  "imprinting_table.mdx": "Imprinting Table",
-  "signet_workbench.mdx": "Signet Workbench",
-  "invocation_stone.mdx": "Invocation Stone",
-  "warding_bell.mdx": "Warding Bell",
-  "glade_lantern.mdx": "Glade Lantern"
+  "alchemical_workbench.mdx": "Алхимический верстак",
+  "drafting_table.mdx": "Чертёжный стол",
+  "research_table.mdx": "Пресс для свитков",
+  "imprinting_table.mdx": "Стол запечатления",
+  "signet_workbench.mdx": "Верстак печаток",
+  "invocation_stone.mdx": "Камень призыва",
+  "warding_bell.mdx": "Сторожевой колокол",
+  "glade_lantern.mdx": "Полянный фонарь"
 }
