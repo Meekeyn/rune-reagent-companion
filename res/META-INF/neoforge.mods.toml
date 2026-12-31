@@ -4,7 +4,7 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="rrcompanion"
-version="3.2.1"
+version="3.2.2"
 displayName="Rune & Reagent: Companion"
 logoFile="rrcompanion_logo.png"
 logoBlur=false
