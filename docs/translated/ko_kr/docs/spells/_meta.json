@@ -1,6 +1,7 @@
 {
   "overview.mdx": "주문 목록을 읽는 방법",
   "categories.mdx": "주문 카테고리",
+  "by_tier.mdx": "등급별 주문",
   "coal.mdx": "주문 - 불(석탄)",
   "redstone.mdx": "주문 - 에너지(레드스톤)",
   "copper.mdx": "주문 - 번개(구리)",
